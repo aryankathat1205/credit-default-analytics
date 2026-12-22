@@ -1,0 +1,3 @@
+outcome,customers,avg_monthly_bill_ntd,avg_monthly_payment_ntd
+defaulted,6636,43470.49,3328.22
+not_defaulted,23364,45404.82,5828.24

@@ -1,0 +1,7 @@
+overdue_group,limit_group,customers,defaults,default_rate_pct
+any_overdue,under_100k,5146,2457,47.75
+any_overdue,100k_to_499k,4781,1801,37.67
+any_overdue,500k_plus,142,44,30.99
+none_overdue,under_100k,6304,955,15.15
+none_overdue,100k_to_499k,12841,1319,10.27
+none_overdue,500k_plus,786,60,7.63

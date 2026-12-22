@@ -1,0 +1,20 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Keep local source/processed customer-level data outside the public repository.
+data/raw/
+data/processed/
+
+# Customer-level exports duplicate the local source data. Keep aggregate exports.
+reports/exports/*/customer_dashboard.csv
+
+# Local logs and editor/OS scratch files.
+*.log
+.idea/
+.vscode/
